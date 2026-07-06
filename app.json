@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "testing-app",
-    "slug": "testing-app",
+    "name": "counter-app",
+    "slug": "counter-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
